@@ -1,0 +1,4 @@
+# Secrets never tracked (two-PC sync)
+.env
+.env.*
+!.env.example
